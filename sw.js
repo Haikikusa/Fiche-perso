@@ -1,5 +1,5 @@
-// Généré par tools/build-pwa.js, version 20261123165303
-const VERSION = '20261123165303';
+// Généré par tools/build-pwa.js, version 20261123171130
+const VERSION = '20261123171130';
 const CACHE = 'fiche-perso-' + VERSION;
 const FICHIERS = ["./","index.html","manifest.webmanifest","icon-192.png","icon-512.png","apple-touch-icon.png","fiche.enc"];
 
